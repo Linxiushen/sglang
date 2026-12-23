@@ -625,5 +625,9 @@ POSITIONAL_FIELD_ORDER = (
     "mscclpp_mode",
     "mscclpp_ep_layout",
     "disable_flash_rebalance",
+    "ssl_port",
+    "ssl_allowed_client_identities",
+    "plaintext_listener_routes",
+    "ssl_client_auth",
 )
 # fmt: on
